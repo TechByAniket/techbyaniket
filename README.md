@@ -1,9 +1,9 @@
-<!--
-  GitHub Profile README
-  Repository name: TechByAniket
--->
-
-<h1 align="center">Hey, I'm Aniket Khemnar 👋</h1>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=34&duration=1&pause=100000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Aniket+Khemnar+%F0%9F%91%8B"
+    alt="Hey, I'm Aniket Khemnar"
+  />
+</p>
 
 <h3 align="center">Software Engineer · Backend & Full-Stack Developer · AI Enthusiast</h3>
 
@@ -29,17 +29,17 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a final-year Computer Engineering student at **Pillai College of Engineering**, interested in building reliable backend systems and full-stack products.
+I'm a final-year Computer Engineering student at **Pillai College of Engineering**, passionate about building reliable backend systems, scalable applications, and meaningful digital products.
 
-- 💻 Focused on software engineering and backend development.
-- ⚙️ Build applications with Java, Spring Boot, Python, React, and PostgreSQL.
-- 🤖 Exploring Retrieval-Augmented Generation (RAG), LLM integrations, and AI applications.
+- 💻 Interested in Software Engineering and Backend Development.
+- ⚙️ Building applications using Java, Spring Boot, Python, React, and PostgreSQL.
+- 🤖 Exploring Generative AI, Retrieval-Augmented Generation (RAG), and LLM-powered applications.
 - 🧠 Strengthening my foundations in Data Structures, Algorithms, and System Design.
-- 🚀 Enjoy taking ideas from initial design through implementation and deployment.
+- 🚀 Enjoy taking ideas from architecture and development to deployment.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 **Languages**
 
@@ -95,9 +95,10 @@ I'm a final-year Computer Engineering student at **Pillai College of Engineering
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 01 · CampusUtsav
+
 **Full-Stack College Event Management Platform**
 
 A centralized platform for managing college events, registrations, approvals, and attendance.
@@ -109,39 +110,48 @@ A centralized platform for managing college events, registrations, approvals, an
 
 `Java` `Spring Boot` `React` `PostgreSQL` `Supabase`
 
-🔗 [Live Application](https://campusutsav.vercel.app) · [GitHub Repository](https://github.com/TechByAniket/CampusUtsav)
+<p align="center">
+  <a href="https://campusutsav.vercel.app">Live Application</a> ·
+  <a href="https://github.com/TechByAniket/CampusUtsav">GitHub Repository</a>
+</p>
 
 ### 02 · DocuMind AI
-**RAG-Based Document Chat Application**
+
+**RAG-Based Intelligent Document Chat Application**
 
 An AI-powered application that lets users upload PDFs, ask questions, and receive context-aware answers with source citations.
 
-- Implemented Retrieval-Augmented Generation (RAG) using vector embeddings and semantic search.
+- Implemented Retrieval-Augmented Generation (RAG) using embeddings and semantic search.
 - Integrated Gemini for AI-powered question answering.
 - Used Qdrant for vector storage and retrieval.
 - Implemented source citations with an interactive PDF viewer.
 - Integrated authentication and cloud document storage.
 
-`Python` `FastAPI` `LangChain` `Gemini` `Qdrant` `PostgreSQL`
+`Python` `FastAPI` `LangChain` `Gemini` `Qdrant` `Supabase`
 
-🔗 [Live Application](https://documind-ai-chat.vercel.app)
+<p align="center">
+  <a href="https://documind-ai-chat.vercel.app">Live Application</a>
+</p>
 
 ### 03 · Alegria
-**Official Festival Website**
 
-Contributed to the official website of Alegria – The Festival of Joy.
+**Official College Festival Website**
+
+Contributed to the development and maintenance of the official website for Alegria – The Festival of Joy.
 
 - Developed responsive frontend components.
 - Implemented event content updates.
-- Maintained website functionality and user experience during festival engagement.
+- Contributed to website functionality and user experience.
 
 `Next.js` `Tailwind CSS` `PostgreSQL`
 
-🔗 [Official Website](https://alegria.co.in)
+<p align="center">
+  <a href="https://alegria.co.in">Official Website</a>
+</p>
 
 ---
 
-## Achievements & Leadership
+## 🏆 Achievements & Leadership
 
 - 🏆 **2nd Runner-Up – Coder of the Year (2025–26):** Secured Rank 1 in the final round of a college-wide programming contest.
 - ⚡ **Technical Head – HackCelestial 3.0:** Led event execution and judging operations for a 24-hour national hackathon with 500+ registrants and 115+ finalist teams.
@@ -150,11 +160,11 @@ Contributed to the official website of Alegria – The Festival of Joy.
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=TechByAniket&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=percentile" alt="GitHub statistics">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechByAniket&layout=donut&langs_count=8&theme=github_dark&hide_border=true" alt="Most used languages">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=TechByAniket&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=percentile" alt="GitHub statistics">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TechByAniket&layout=donut&langs_count=8&theme=github_dark&hide_border=true" alt="Most used languages">
 </p>
 
 <p align="center">
@@ -164,36 +174,40 @@ Contributed to the official website of Alegria – The Festival of Joy.
 ### Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TechByAniket&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=TechByAniket&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph">
 </p>
 
 ### GitHub Achievements
 
 <p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=TechByAniket&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub profile trophies">
+  <img width="100%" src="https://trophy.ryglcloud.net/?username=TechByAniket&theme=onestar&no-frame=true&no-bg=true&column=7" alt="GitHub profile trophies">
 </p>
 
 ### Contribution Overview
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/TechByAniket/TechByAniket/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TechByAniket/TechByAniket/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TechByAniket/TechByAniket/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/TechByAniket/TechByAniket/output/github-contribution-grid-snake.svg">
+  </picture>
 </p>
 
 ---
 
-## Currently Exploring
+## 🌱 Currently Exploring
 
-| Area | Focus |
-|:---|:---|
-| Backend Engineering | Java, Spring Boot, REST APIs |
-| System Design | Scalable architectures and design fundamentals |
-| Problem Solving | Data Structures & Algorithms |
-| AI Engineering | RAG, LLMs, Vector Search |
-| Full-Stack Development | React, Next.js, PostgreSQL |
+| Area                   | Focus                                          |
+| :--------------------- | :--------------------------------------------- |
+| Backend Engineering    | Java, Python Spring Boot, REST APIs, FastAPI   |
+| System Design          | Scalable architectures and design fundamentals |
+| Problem Solving        | Data Structures & Algorithms                   |
+| AI Engineering         | RAG, LLMs, Vector Search                       |
+| Full-Stack Development | React, Next.js, PostgreSQL                     |
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="mailto:aniketkhemnar27@gmail.com">
