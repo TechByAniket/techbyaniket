@@ -1,98 +1,220 @@
-# 👋 Hi, I'm Aniket Khemnar
+<!--
+  GitHub Profile README
+  Repository name: TechByAniket
+-->
 
-### 💻 Computer Engineering Student | Software Engineering • Full Stack • AI/ML
+<h1 align="center">Hey, I'm Aniket Khemnar 👋</h1>
 
-I'm a **final-year Computer Engineering student at Pillai University** who enjoys building practical software and understanding how systems work under the hood.
-
-* 🔭 Building full-stack applications with **Java, Spring Boot, React & PostgreSQL**
-* 🧠 Strengthening **DSA, Core Java, Backend Development & System Design**
-* 🤖 Exploring **AI/ML, Data Engineering & Cloud**
-* 🚀 Interested in **Software Engineering and AI/ML opportunities**
-* 🤝 Open to collaborating on **backend, full-stack and AI/ML projects**
-* ⚡ I like turning ideas into working products and learning by building
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-![Java](https://img.shields.io/badge/Java-%23ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233670A0?style=for-the-badge\&logo=python\&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
-### Backend
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-%236DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-%23000000?style=for-the-badge\&logo=hibernate\&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-%2320232a?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-
-### Databases & Cloud
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-%233FCF8E?style=for-the-badge\&logo=supabase\&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900?style=for-the-badge\&logo=amazon-aws\&logoColor=white)
-
-### Data & ML
-
-![NumPy](https://img.shields.io/badge/NumPy-%23013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff?style=for-the-badge\&logo=matplotlib\&logoColor=black)
-![Seaborn](https://img.shields.io/badge/Seaborn-%231E88E5?style=for-the-badge)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-%23F05033?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011?style=for-the-badge\&logo=github\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-%23FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-%230078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-%23000000?style=for-the-badge&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
----
-
-## 🚀 Featured Project
-
-### 🎪 CampusUtsav
-
-**Full-stack college event management platform** built with:
-
-`Spring Boot` `React` `PostgreSQL`
-
-Features include:
-
-* 🔐 Role-based authentication & protected routes
-* 👥 Team creation and event registration
-* 📱 QR-based attendance management
-* ✅ Eligibility validation
-* 📊 Organizer analytics
-* 📧 Notifications
-* ⚙️ REST APIs with layered backend architecture
-
----
-
-## 🏆 Achievements & Leadership
-
-* 🥇 **2nd Runner Up, Coder of the Year 2025–26**
-* 👨‍💻 **Technical Head — HackCelestial 3.0**, 24-hour national-level hackathon
-* 🎤 **Technical Speaker** — Web Application Development with Python (Flask)
-
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/aniket-khemnar-4b7811286)
-
----
+<h3 align="center">Software Engineer · Backend & Full-Stack Developer · AI Enthusiast</h3>
 
 <p align="center">
-  <i>Building. Learning. Improving. 🚀</i>
+  Building practical software, thoughtful user experiences, and AI-powered applications.
+</p>
+
+<p align="center">
+  <a href="https://github.com/TechByAniket">
+    <img src="https://img.shields.io/badge/GitHub-TechByAniket-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://linkedin.com/in/aniket-khemnar-4b7811286">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:aniketkhemnar27@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
+
+<p align="center">
+  📍 Navi Mumbai, Maharashtra, India
+</p>
+
+---
+
+## About Me
+
+I'm a final-year Computer Engineering student at **Pillai College of Engineering**, interested in building reliable backend systems and full-stack products.
+
+- 💻 Focused on software engineering and backend development.
+- ⚙️ Build applications with Java, Spring Boot, Python, React, and PostgreSQL.
+- 🤖 Exploring Retrieval-Augmented Generation (RAG), LLM integrations, and AI applications.
+- 🧠 Strengthening my foundations in Data Structures, Algorithms, and System Design.
+- 🚀 Enjoy taking ideas from initial design through implementation and deployment.
+
+## Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+</p>
+
+**Backend & APIs**
+
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security">
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT">
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square" alt="REST APIs">
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+</p>
+
+**Databases & AI**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant">
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
+
+---
+
+## Featured Projects
+
+### 01 · CampusUtsav
+**Full-Stack College Event Management Platform**
+
+A centralized platform for managing college events, registrations, approvals, and attendance.
+
+- Developed secure REST APIs with role-based authentication and authorization.
+- Built multi-level event approval workflows.
+- Integrated QR-based attendance tracking and organizer analytics.
+- Implemented automated email and in-app notifications.
+
+`Java` `Spring Boot` `React` `PostgreSQL` `Supabase`
+
+🔗 [Live Application](https://campusutsav.vercel.app) · [GitHub Repository](https://github.com/TechByAniket/CampusUtsav)
+
+### 02 · DocuMind AI
+**RAG-Based Document Chat Application**
+
+An AI-powered application that lets users upload PDFs, ask questions, and receive context-aware answers with source citations.
+
+- Implemented Retrieval-Augmented Generation (RAG) using vector embeddings and semantic search.
+- Integrated Gemini for AI-powered question answering.
+- Used Qdrant for vector storage and retrieval.
+- Implemented source citations with an interactive PDF viewer.
+- Integrated authentication and cloud document storage.
+
+`Python` `FastAPI` `LangChain` `Gemini` `Qdrant` `PostgreSQL`
+
+🔗 [Live Application](https://documind-ai-chat.vercel.app)
+
+### 03 · Alegria
+**Official Festival Website**
+
+Contributed to the official website of Alegria – The Festival of Joy.
+
+- Developed responsive frontend components.
+- Implemented event content updates.
+- Maintained website functionality and user experience during festival engagement.
+
+`Next.js` `Tailwind CSS` `PostgreSQL`
+
+🔗 [Official Website](https://alegria.co.in)
+
+---
+
+## Achievements & Leadership
+
+- 🏆 **2nd Runner-Up – Coder of the Year (2025–26):** Secured Rank 1 in the final round of a college-wide programming contest.
+- ⚡ **Technical Head – HackCelestial 3.0:** Led event execution and judging operations for a 24-hour national hackathon with 500+ registrants and 115+ finalist teams.
+- 🎤 **Technical Speaker:** Conducted a hands-on workshop on web application development using Python and Flask.
+- 💻 **Technical Team – Alegria:** Contributed to the development and maintenance of the official festival website.
+
+---
+
+## GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=TechByAniket&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=percentile" alt="GitHub statistics">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechByAniket&layout=donut&langs_count=8&theme=github_dark&hide_border=true" alt="Most used languages">
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=TechByAniket&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+</p>
+
+### Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TechByAniket&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph">
+</p>
+
+### GitHub Achievements
+
+<p align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=TechByAniket&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub profile trophies">
+</p>
+
+### Contribution Overview
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/TechByAniket/TechByAniket/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake">
+</p>
+
+---
+
+## Currently Exploring
+
+| Area | Focus |
+|:---|:---|
+| Backend Engineering | Java, Spring Boot, REST APIs |
+| System Design | Scalable architectures and design fundamentals |
+| Problem Solving | Data Structures & Algorithms |
+| AI Engineering | RAG, LLMs, Vector Search |
+| Full-Stack Development | React, Next.js, PostgreSQL |
+
+---
+
+## Let's Connect
+
+<p align="center">
+  <a href="mailto:aniketkhemnar27@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://linkedin.com/in/aniket-khemnar-4b7811286">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/TechByAniket">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=TechByAniket&label=PROFILE%20VIEWS&color=EA580C&style=flat-square" alt="Profile views">
+</p>
+
+<p align="center">
+  <i>Building meaningful things. Learning continuously. Shipping consistently.</i>
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting my profile! ⭐</sub>
 </p>
